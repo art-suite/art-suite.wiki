@@ -1,4 +1,4 @@
-### What is the Art-Suite?
+### What is the Art.Suite?
 
 A collection of tools with two main goals:
 
