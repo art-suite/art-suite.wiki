@@ -32,7 +32,7 @@ Support packages:
 * [Art.Events](https://github.com/Imikimi-LLC/art-events) - Art.Engine's event system foundation
 * [Art.Engine.Remote](https://github.com/Imikimi-LLC/art-engine-remote/wiki) - support for running ArtReact and ArtFlux in a webworker
 
-### Where to Start
+### Get Started
 
 Though you can write apps in the ArtEngine directly, the preferred method is to use ArtReact and ArtFlux. To get started, follow the instructions for the ArtReact Boiler Plate app: 
 
