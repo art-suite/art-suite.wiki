@@ -31,3 +31,17 @@ Support packages:
 * [Art.Text](https://github.com/Imikimi-LLC/art-text) - HTMLCanvas based Text layout
 * [Art.Events](https://github.com/Imikimi-LLC/art-events) - Art.Engine's event system foundation
 * [Art.Engine.Remote](https://github.com/Imikimi-LLC/art-engine-remote/wiki) - support for running ArtReact and ArtFlux in a webworker
+
+### Where to Start
+
+Though you can write apps in the ArtEngine directly, the preferred method is to use ArtReact and ArtFlux. To get started, follow the instructions for the ArtReact Boiler Plate app: 
+
+* https://github.com/Imikimi-LLC/art-react-boiler_plate
+
+Since the documentation is far from complete at this time, we recommend learning directly from the code. All the Art* libraries are well tested. Running and examining their tests is the most definitive documentation. 
+
+A more example-based way to learn about the Art-Apps is to look at the ArtEngine and ArtReact demos:
+
+* https://github.com/Imikimi-LLC/art-engine-demos
+* https://github.com/Imikimi-LLC/art-react-demos
+* https://github.com/Imikimi-LLC/art-suite-tutorial
