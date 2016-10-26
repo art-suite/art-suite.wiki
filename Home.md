@@ -16,7 +16,7 @@ Sub goals include:
 * designer-oriented
 * minimize code (measured in tokens)
 * maximum extensibility at all levels
-* built on standards (CoffeeScript/Javascript and HTMLCanvas)
+* built on ubiquitous standards (Javascript and HTMLCanvas)
 
 ### The Art.Suite
 
