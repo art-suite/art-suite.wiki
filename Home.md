@@ -27,7 +27,7 @@ Primary packages:
 * [Art.Engine](https://github.com/Imikimi-LLC/art-engine/wiki) - UI framework: drawing, layout, animation and events
 * [Art.React](https://github.com/Imikimi-LLC/art-react/wiki) - React-style app development
 * [Art.Flux](https://github.com/Imikimi-LLC/art-flux/wiki) - Shared and Remote data management
-* [Art.Ery](https://github.com/Imikimi-LLC/art-ery/wiki) - One-stop, backend-agnostic framework for developing  the Cloud-half of your app
+* [Art.Ery](https://github.com/Imikimi-LLC/art-ery/wiki) - Backend-agnostic framework for developing the Cloud-half of your app
 
 Support packages:
 
