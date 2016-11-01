@@ -1,8 +1,8 @@
 # ArtSuite: DONT WRITE APPS IN HTML
 
-If your website has a login, has any dynamically generated web pages, or otherwise has a non-trivial amount of code, you are writing an app, not a collection of documents. HTML is an airplane-submarine. It's trying to do two things at the same time which are fundamentally different: be a document format and an app framework. It gets a C+ at the former and a D- at the latter.
+If your website has a login, has any dynamically generated web pages, or otherwise has a non-trivial amount of code, you are writing an app, not a collection of documents. HTML is an [flying-submarine](https://en.wikipedia.org/wiki/Flying_submarine). I.e, it's trying to do two things at the same time which are fundamentally different: be a document format and an app framework. It is impossible to do both those things well at the same time, and HTML proves the point. Further, HTML is biased towards documents over apps.
 
-Enter Art.Suite.
+Enter Art.Suite, a web framework written from the ground up for apps, without HTML.
 
 ### What is the Art.Suite?
 
