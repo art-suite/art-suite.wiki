@@ -1,4 +1,4 @@
-# ArtSuite: DONT WRITE APPS IN HTML
+# ArtSuite: [ZEN](http://www.essenceandartifact.com/2016/02/yagni-and-building-in-house-frameworks.html) Apps for Web and Mobile
 
 If your website has a login, has any dynamically generated web pages, or otherwise has a non-trivial amount of code, you are writing an app, not a collection of documents. HTML is an [flying-submarine](https://en.wikipedia.org/wiki/Flying_submarine). I.e, it's trying to do two things at the same time which are fundamentally different: be a document format and an app framework. It is impossible to do both those things well at the same time, and HTML proves the point. Further, HTML is biased towards documents over apps.
 
@@ -47,7 +47,7 @@ The ArtSuite doc is on github in README files and wikis of the repositories abov
 
 A more example-based way to learn about the Art-Apps is to look at the ArtEngine and ArtReact demos:
 
-* https://github.com/Imikimi-LLC/art-react-demos
+* https://github.com/Imikimi-LLC/art-suite-demos
 * https://github.com/Imikimi-LLC/art-suite-tutorial
 
 We recommend writing apps using ArtReact & ArtFlux, but you can write apps directly using the ArtEngine:
