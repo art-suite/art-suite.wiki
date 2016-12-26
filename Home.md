@@ -58,4 +58,4 @@ We recommend writing apps using ArtReact & ArtFlux, but you can write apps direc
 
 To get started writing your own app, follow the instructions for the ArtReact Boiler Plate app: 
 
-* https://github.com/Imikimi-LLC/art-react-boiler_plate
+* https://github.com/Imikimi-LLC/art-suite-boilerplate
