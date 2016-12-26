@@ -47,12 +47,12 @@ The ArtSuite doc is on github in README files and wikis of the repositories abov
 
 A more example-based way to learn about the Art-Apps is to look at the ArtEngine and ArtReact demos:
 
-* https://github.com/Imikimi-LLC/art-suite-demos
-* https://github.com/Imikimi-LLC/art-suite-tutorial
+* https://github.com/imikimi/art-suite-demos
+* https://github.com/imikimi/art-suite-tutorial
 
 We recommend writing apps using ArtReact & ArtFlux, but you can write apps directly using the ArtEngine:
 
-* https://github.com/Imikimi-LLC/art-engine-demos
+* https://github.com/imikimi/art-engine-demos
 
 ### Write Your App
 
