@@ -20,7 +20,7 @@ Sub goals include:
 
 ### Live Demo
 
-* [Art Suite Demos](http://imikimi.github.io/art-suite-demos/) ([source](https://github.com/imikimi/art-suite-demos))
+Try the live demos: [Art Suite Demos](http://imikimi.github.io/art-suite-demos/) ([source](https://github.com/imikimi/art-suite-demos))
 
 ### The Art.Suite
 
