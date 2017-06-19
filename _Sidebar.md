@@ -18,4 +18,4 @@ ArtSuite is a wrapper for many NPMs:
 * [Art.StandardLib](https://github.com/Imikimi-LLC/art-standard-lib)<br>stdlib for JavaScript
 * [Art.Validator](https://github.com/Imikimi-LLC/art-validator)<br>validate object props
 * [Neptune-Namespaces](https://github.com/Imikimi-LLC/neptune-namespaces)<br>JavaScript namespaces
-* more: [Full Art-Suite Listing]
+* more: [[Full Art-Suite Listing]]
