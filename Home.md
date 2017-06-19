@@ -30,21 +30,15 @@ You can also see an in-production application here: [imikimi.com](http://imikimi
 
 ### Documentation
 
-The ArtSuite doc is on github in README files and wikis of the repositories above. Since the documentation is far from complete at this time, we recommend learning directly from the code. All the Art* libraries are well tested. Running and examining their tests is the most definitive documentation. 
+The ArtSuite doc is on primarily on Github in the READMEs and wikis of each package. The documentation is far from complete, so you please also check out the many available examples. Also, all the ArtSuite packages are well tested. These tests are considered the definitive documentation, and, therefor, they are designed to be as readable as possible.
 
-### Get Started
+### ArtSuite Examples
 
-A more example-based way to learn about the Art-Apps is to look at the ArtEngine and ArtReact demos:
+The ArtSuiteDemos is an 
 
-* https://github.com/imikimi/art-suite-demos
-* https://github.com/imikimi/art-suite-tutorial
-
-We recommend writing apps using ArtReact & ArtFlux, but you can write apps directly using the ArtEngine:
-
-* https://github.com/imikimi/art-engine-demos
+* [ArtSuiteDemos](https://github.com/imikimi/art-suite-demos) is an extensive and growing collection of demos showing off every aspect of the ArtSuite's UI aspects: ArtEngine, ArtReact and ArtFlux.
+* [ArtSuiteTutorial](https://github.com/imikimi/art-suite-tutorial) is a multi-step tutorial showcasing how to build a working chat app, step by step.
 
 ### Write Your App
 
-To get started writing your own app, follow the instructions for the ArtReact Boiler Plate app: 
-
-* https://github.com/imikimi/art-suite-boilerplate
+To get started writing your own app, use the [ArtBuildConfigurator](https://github.com/imikimi/art-build-configurator).
