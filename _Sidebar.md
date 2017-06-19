@@ -6,6 +6,7 @@ The ArtSuite is a collection of packages designed work together and also à la c
 * [Art.React](https://github.com/Imikimi-LLC/art-react/wiki)<br>React-style apps
 * [Art.Flux](https://github.com/Imikimi-LLC/art-flux/wiki)<br>Shared data
 * [Art.Ery](https://github.com/imikimi/art-ery)<br>for the Cloud
+* [CaffeineScript.com]<br>preferred language for ArtSuite
 
 # Support NPMs
 
