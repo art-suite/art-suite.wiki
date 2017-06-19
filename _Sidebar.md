@@ -1,3 +1,5 @@
+ArtSuite is a wrapper for many NPMs:
+
 # Primary NPMs
 
 * [Art.Engine](https://github.com/Imikimi-LLC/art-engine/wiki) - HTMLCanvas UI
@@ -7,9 +9,9 @@
 
 # Support NPMs
 
-* [Art.Atomic](https://github.com/Imikimi-LLC/art-atomic) - Point, Rectangle, Color
+* [Art.Atomic](https://github.com/Imikimi-LLC/art-atomic)<br>Point, Rectangle, Color
 * [Art.BuildConfigurator](https://github.com/Imikimi-LLC/art-build-configurator) - init and configure NPMs
-* [Art.Canvas](https://github.com/Imikimi-LLC/art-canvas) - Enhanced HTMLCanvas drawing
+* [Art.Canvas](https://github.com/Imikimi-LLC/art-canvas) - enhanced HTMLCanvas
 * [Art.ClassSystem](https://github.com/Imikimi-LLC/art-standard-lib) - enhanced Classes
 * [Art.Config](https://github.com/Imikimi-LLC/art-config) - configuration
 * [Art.RestClient](https://github.com/Imikimi-LLC/art-rest-client) - promise-based REST-client for browser and Node
