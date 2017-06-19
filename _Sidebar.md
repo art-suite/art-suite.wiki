@@ -1,4 +1,4 @@
-ArtSuite is a wrapper for many NPMs:
+The ArtSuite is a collection of packages designed work together and also à la carte.
 
 # Primary NPMs
 
