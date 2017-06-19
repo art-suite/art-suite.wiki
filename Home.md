@@ -28,28 +28,6 @@ Go to the [Wiki](https://github.com/imikimi/art-suite/wiki) for documentation an
 
 You can also see an in-production application here: [imikimi.com](http://imikimi.com/). Click the "ADD MY PHOTOS" button. Click the "more" menu at the top and select "Kimi Frame Maker." The pop-over image editor is written 100% in ArtSuite.
 
-
-### The Art.Suite
-
-The Suite consists of many packages that work together.
-
-Primary packages:
-
-* [Art.Engine](https://github.com/Imikimi-LLC/art-engine/wiki) - UI framework: drawing, layout, animation and events
-* [Art.React](https://github.com/Imikimi-LLC/art-react/wiki) - React-style app development
-* [Art.Flux](https://github.com/Imikimi-LLC/art-flux/wiki) - Shared and Remote data management
-* [Art.Ery](https://github.com/imikimi/art-ery) - Backend-agnostic framework for developing the Cloud-half of your app
-
-Support packages:
-
-* [Neptune-Namespaces](https://github.com/Imikimi-LLC/neptune-namespaces) - Reduce code size with automatic namespaces generated from directory structures
-* [Art.Foundation](https://github.com/Imikimi-LLC/art-foundation) - standard lib for javascript/coffeescript
-* [Art.Atomic](https://github.com/Imikimi-LLC/art-atomic) - Atomic classes: Point, Rectangle, Color, etc...
-* [Art.Canvas](https://github.com/Imikimi-LLC/art-canvas) - HTMLCanvas and WebGL abstractions
-* [Art.Text](https://github.com/Imikimi-LLC/art-text) - HTMLCanvas based Text layout
-* [Art.Events](https://github.com/Imikimi-LLC/art-events) - Art.Engine's event system foundation
-* [Art.Engine.Remote](https://github.com/Imikimi-LLC/art-engine-remote/wiki) - support for running ArtReact and ArtFlux in a webworker
-
 ### Documentation
 
 The ArtSuite doc is on github in README files and wikis of the repositories above. Since the documentation is far from complete at this time, we recommend learning directly from the code. All the Art* libraries are well tested. Running and examining their tests is the most definitive documentation. 
