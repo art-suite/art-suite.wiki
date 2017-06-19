@@ -18,10 +18,6 @@ Sub goals include:
 * maximum extensibility at all levels
 * built on ubiquitous standards (Javascript and HTMLCanvas)
 
-### [The ArtSuite Wiki](https://github.com/imikimi/art-suite/wiki)
-
-Go to the [Wiki](https://github.com/imikimi/art-suite/wiki) for documentation and more.
-
 ### Demos Live, on the Web
 
 [Launch Art Suite Demos](http://imikimi.github.io/art-suite-demos/) ([github](https://github.com/imikimi/art-suite-demos))
