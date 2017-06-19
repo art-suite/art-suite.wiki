@@ -1,9 +1,9 @@
 # Primary NPMs
 
 * [Art.Engine](https://github.com/Imikimi-LLC/art-engine/wiki) - HTMLCanvas UI
-* [Art.React](https://github.com/Imikimi-LLC/art-react/wiki) - React-style app development
-* [Art.Flux](https://github.com/Imikimi-LLC/art-flux/wiki) - Shared and Remote data management
-* [Art.Ery](https://github.com/imikimi/art-ery) - Cloud resource management
+* [Art.React](https://github.com/Imikimi-LLC/art-react/wiki) - React-style apps
+* [Art.Flux](https://github.com/Imikimi-LLC/art-flux/wiki) - Shared data
+* [Art.Ery](https://github.com/imikimi/art-ery) - for the Cloud
 
 # Support NPMs
 
