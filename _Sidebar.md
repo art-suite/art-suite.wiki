@@ -7,10 +7,13 @@
 
 # Support NPMs
 
-* [Neptune-Namespaces](https://github.com/Imikimi-LLC/neptune-namespaces) - Reduce code size with automatic namespaces generated from directory structures
-* [Art.Foundation](https://github.com/Imikimi-LLC/art-foundation) - standard lib for javascript/coffeescript
-* [Art.Atomic](https://github.com/Imikimi-LLC/art-atomic) - Atomic classes: Point, Rectangle, Color, etc...
-* [Art.Canvas](https://github.com/Imikimi-LLC/art-canvas) - HTMLCanvas and WebGL abstractions
-* [Art.Text](https://github.com/Imikimi-LLC/art-text) - HTMLCanvas based Text layout
-* [Art.Events](https://github.com/Imikimi-LLC/art-events) - Art.Engine's event system foundation
-* [Art.Engine.Remote](https://github.com/Imikimi-LLC/art-engine-remote/wiki) - support for running ArtReact and ArtFlux in a webworker
+* [Art.Atomic](https://github.com/Imikimi-LLC/art-atomic) - Point, Rectangle, Color
+* [Art.BuildConfigurator](https://github.com/Imikimi-LLC/art-build-configurator) - init and configure NPMs
+* [Art.Canvas](https://github.com/Imikimi-LLC/art-canvas) - Enhanced HTMLCanvas drawing
+* [Art.ClassSystem](https://github.com/Imikimi-LLC/art-standard-lib) - enhanced Classes
+* [Art.Config](https://github.com/Imikimi-LLC/art-config) - configuration
+* [Art.RestClient](https://github.com/Imikimi-LLC/art-rest-client) - promise-based REST-client for browser and Node
+* [Art.StandardLib](https://github.com/Imikimi-LLC/art-standard-lib) - stdlib for JavaScript
+* [Art.Validator](https://github.com/Imikimi-LLC/art-validator) - validate object props
+* [Neptune-Namespaces](https://github.com/Imikimi-LLC/neptune-namespaces) - JavaScript namespaces
+* more: [Full Art-Suite Listing]
