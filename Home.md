@@ -1,8 +1,8 @@
 # ArtSuite: [ZEN](http://www.essenceandartifact.com/2016/02/yagni-and-building-in-house-frameworks.html) Apps for Web and Mobile
 
-If your website has a login, has any dynamically generated web pages, or otherwise has a non-trivial amount of code, you are writing an app, not a collection of documents. HTML is a [flying-submarine](https://en.wikipedia.org/wiki/Flying_submarine). I.e, it's trying to do two things at the same time which are fundamentally different: be a document format and an app framework. It is impossible to do both those things well at the same time, and HTML proves the point. Further, HTML is biased towards documents over apps.
+If your website has a login, has any dynamically generated web pages, or otherwise has a non-trivial amount of code, you are writing an app, not a collection of documents. HTML is an [flying-submarine](https://en.wikipedia.org/wiki/Flying_submarine). I.e, it's trying to do two things at the same time which are fundamentally different: be a document format and an app framework. It is impossible to do both those things well at the same time.
 
-Enter Art.Suite, a web framework written from the ground up for apps, without HTML.
+Enter Art.Suite, a modern, clean, canvas and JavaScript-based framework for writing web-apps without HTML. Not only can you write full-featured, responsive web-apps with ease, you can also deploy high quality hybrid Android and iOS apps with 90%+ code reuse.
 
 ### What is the Art.Suite?
 
@@ -18,9 +18,16 @@ Sub goals include:
 * maximum extensibility at all levels
 * built on ubiquitous standards (Javascript and HTMLCanvas)
 
-### Live Demo
+### [The ArtSuite Wiki](https://github.com/imikimi/art-suite/wiki)
 
-Try the live demos: [Art Suite Demos](http://imikimi.github.io/art-suite-demos/) ([source](https://github.com/imikimi/art-suite-demos))
+Go to the [Wiki](https://github.com/imikimi/art-suite/wiki) for documentation and more.
+
+### Demos Live, on the Web
+
+[Launch Art Suite Demos](http://imikimi.github.io/art-suite-demos/) ([github](https://github.com/imikimi/art-suite-demos))
+
+You can also see an in-production application here: [imikimi.com](http://imikimi.com/). Click the "ADD MY PHOTOS" button. Click the "more" menu at the top and select "Kimi Frame Maker." The pop-over image editor is written 100% in ArtSuite.
+
 
 ### The Art.Suite
 
