@@ -1,10 +1,10 @@
-# ArtSuite: [ZEN](http://www.essenceandartifact.com/2016/02/yagni-and-building-in-house-frameworks.html) Apps for Web and Mobile
+# ArtSuiteJS: [ZEN](http://www.essenceandartifact.com/2016/02/yagni-and-building-in-house-frameworks.html) Apps for Web and Mobile
 
 If your website has a login, has any dynamically generated web pages, or otherwise has a non-trivial amount of code, you are writing an app, not a collection of documents. HTML is an [flying-submarine](https://en.wikipedia.org/wiki/Flying_submarine). I.e, it's trying to do two things at the same time which are fundamentally different: be a document format and an app framework. It is impossible to do both those things well at the same time.
 
-Enter Art.Suite, a modern, clean, canvas and JavaScript-based framework for writing web-apps without HTML. Not only can you write full-featured, responsive web-apps with ease, you can also deploy high quality hybrid Android and iOS apps with 90%+ code reuse.
+Enter ArtSuiteJS, a modern, clean, canvas and JavaScript-based framework for writing web-apps without HTML. Not only can you write full-featured, responsive web-apps with ease, you can also deploy high quality hybrid Android and iOS apps with 90%+ code reuse.
 
-### What is the Art.Suite?
+### What is the ArtSuiteJS?
 
 A collection of tools with two main goals:
 
@@ -22,17 +22,17 @@ Sub goals include:
 
 [Launch Art Suite Demos](http://imikimi.github.io/art-suite-demos/) ([github](https://github.com/imikimi/art-suite-demos))
 
-You can also see an in-production application here: [imikimi.com](http://imikimi.com/). Click the "ADD MY PHOTOS" button. Click the "more" menu at the top and select "Kimi Frame Maker." The pop-over image editor is written 100% in ArtSuite.
+You can also see an in-production application here: [imikimi.com](http://imikimi.com/). Click the "ADD MY PHOTOS" button. Click the "more" menu at the top and select "Kimi Frame Maker." The pop-over image editor is written 100% in ArtSuiteJS.
 
 ### Documentation
 
-The ArtSuite doc is on primarily on Github in the READMEs and wikis of each package. The documentation is far from complete, so you please also check out the many available examples. Also, all the ArtSuite packages are well tested. These tests are considered the definitive documentation, and, therefor, they are designed to be as readable as possible.
+The ArtSuiteJS doc is on primarily on Github in the READMEs and wikis of each package. The documentation is far from complete, so you please also check out the many available examples. Also, all the ArtSuiteJS packages are well tested. These tests are considered the definitive documentation, and, therefor, they are designed to be as readable as possible.
 
-### ArtSuite Examples
+### ArtSuiteJS Examples
 
 The ArtSuiteDemos is an 
 
-* [ArtSuiteDemos](https://github.com/imikimi/art-suite-demos) is an extensive and growing collection of demos showing off every aspect of the ArtSuite's UI aspects: ArtEngine, ArtReact and ArtFlux.
+* [ArtSuiteDemos](https://github.com/imikimi/art-suite-demos) is an extensive and growing collection of demos showing off every aspect of the ArtSuiteJS's UI aspects: ArtEngine, ArtReact and ArtFlux.
 * [ArtSuiteTutorial](https://github.com/imikimi/art-suite-tutorial) is a multi-step tutorial showcasing how to build a working chat app, step by step.
 
 ### Write Your App
